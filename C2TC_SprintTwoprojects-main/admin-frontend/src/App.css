@@ -1,0 +1,44 @@
+/* App layout + navbar + basic theme */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(180deg, #c2e9fb, #a1c4fd);
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+.page-container {
+  text-align: center;
+  padding: 40px;
+}
+
+.btn {
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #0056b3;
+}
+
+.admin-table {
+  width: 80%;
+  margin: 20px auto;
+  border-collapse: collapse;
+}
+
+.admin-table th,
+.admin-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+.admin-table th {
+  background-color: #007bff;
+  color: #fff;
+}
